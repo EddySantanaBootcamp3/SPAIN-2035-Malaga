@@ -8,6 +8,12 @@
 
 **[Explorar dashboard interactivo](https://spain-2035-malaga.streamlit.app/)** · [Notebook](SPAIN_2035_Malaga.ipynb) · [Documentación técnica](DOCUMENTACION_MULTIPAGINA.md)
 
+### Cómo utilizar este análisis
+
+- **Comparar zonas:** usa los alquileres observados por sección censal para explorar diferencias de precio.
+- **Probar un presupuesto:** ajusta ingresos y gastos en el dashboard. Los escenarios no sustituyen cotizaciones ni recomendaciones financieras.
+- **Revisar el modelo:** la regresión lineal obtuvo el menor error en la comparación retrospectiva. El simulador conserva Gradient Boosting; comparar modelos y elegir cuál se despliega son decisiones distintas.
+
 ![Vista del atlas de Málaga](web/SPAIN2035_vista_simulador.png)
 
 ## Resultados destacados
